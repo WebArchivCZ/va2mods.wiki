@@ -1,5 +1,3 @@
-### SLES 12 | Installation notes for NLCR ###
-
 ## Description ##  
 Instructions for installation in SUSE Linux Enterprise Server 12.  
 
